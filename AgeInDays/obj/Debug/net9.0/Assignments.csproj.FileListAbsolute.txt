@@ -1,0 +1,14 @@
+C:\Users\hager\source\repos\AgeInDays\AgeInDays\obj\Debug\net9.0\Assignments.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hager\source\repos\AgeInDays\AgeInDays\obj\Debug\net9.0\Assignments.AssemblyInfoInputs.cache
+C:\Users\hager\source\repos\AgeInDays\AgeInDays\obj\Debug\net9.0\Assignments.AssemblyInfo.cs
+C:\Users\hager\source\repos\AgeInDays\AgeInDays\obj\Debug\net9.0\Assignments.csproj.CoreCompileInputs.cache
+C:\Users\hager\source\repos\AgeInDays\AgeInDays\bin\Debug\net9.0\Assignments.exe
+C:\Users\hager\source\repos\AgeInDays\AgeInDays\bin\Debug\net9.0\Assignments.deps.json
+C:\Users\hager\source\repos\AgeInDays\AgeInDays\bin\Debug\net9.0\Assignments.runtimeconfig.json
+C:\Users\hager\source\repos\AgeInDays\AgeInDays\bin\Debug\net9.0\Assignments.dll
+C:\Users\hager\source\repos\AgeInDays\AgeInDays\bin\Debug\net9.0\Assignments.pdb
+C:\Users\hager\source\repos\AgeInDays\AgeInDays\obj\Debug\net9.0\Assignments.dll
+C:\Users\hager\source\repos\AgeInDays\AgeInDays\obj\Debug\net9.0\refint\Assignments.dll
+C:\Users\hager\source\repos\AgeInDays\AgeInDays\obj\Debug\net9.0\Assignments.pdb
+C:\Users\hager\source\repos\AgeInDays\AgeInDays\obj\Debug\net9.0\Assignments.genruntimeconfig.cache
+C:\Users\hager\source\repos\AgeInDays\AgeInDays\obj\Debug\net9.0\ref\Assignments.dll
