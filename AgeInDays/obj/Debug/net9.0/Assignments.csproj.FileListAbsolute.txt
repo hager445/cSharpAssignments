@@ -12,3 +12,4 @@ C:\Users\hager\source\repos\AgeInDays\AgeInDays\obj\Debug\net9.0\refint\Assignme
 C:\Users\hager\source\repos\AgeInDays\AgeInDays\obj\Debug\net9.0\Assignments.pdb
 C:\Users\hager\source\repos\AgeInDays\AgeInDays\obj\Debug\net9.0\Assignments.genruntimeconfig.cache
 C:\Users\hager\source\repos\AgeInDays\AgeInDays\obj\Debug\net9.0\ref\Assignments.dll
+C:\Users\hager\source\repos\AgeInDays\AgeInDays\obj\Debug\net9.0\Assignments.sourcelink.json
